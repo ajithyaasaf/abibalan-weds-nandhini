@@ -883,105 +883,176 @@
         </g>
       </svg>
 
-      <!-- Scroll-Drawing Background Pulli Kolam SVG -->
-      <svg viewBox="0 0 380 380" class="absolute top-36 left-1/2 -translate-x-1/2 w-[340px] opacity-25 pointer-events-none" fill="none" aria-hidden="true">
-        <path id="kolam-path-1"
-              d="M190 22 C240 22, 358 140, 358 190 C358 240, 240 358, 190 358 C140 358, 22 240, 22 190 C22 140, 140 22, 190 22 Z"
-              stroke="#D4AF37" stroke-width="2" stroke-dasharray="1100" stroke-dashoffset="780" />
-        <path id="kolam-path-2"
-              d="M72 72 C145 48, 235 48, 308 72 C332 145, 332 235, 308 308 C235 332, 145 332, 72 308 C48 235, 48 145, 72 72 Z"
-              stroke="#7A1427" stroke-width="1.6" stroke-dasharray="1020" stroke-dashoffset="760" />
-        <circle cx="190" cy="70" r="3" fill="#D4AF37" /><circle cx="190" cy="310" r="3" fill="#D4AF37" />
-        <circle cx="70" cy="190" r="3" fill="#D4AF37" /><circle cx="310" cy="190" r="3" fill="#D4AF37" />
-        <circle cx="120" cy="120" r="2.5" fill="#9C731D" /><circle cx="260" cy="120" r="2.5" fill="#9C731D" />
-        <circle cx="120" cy="260" r="2.5" fill="#9C731D" /><circle cx="260" cy="260" r="2.5" fill="#9C731D" />
-      </svg>
-
       <!-- Main Hero Card Content -->
       <div class="relative z-10 space-y-4">
         <!-- Family House Header -->
         <div class="space-y-1.5 px-1">
           <p data-en="House of Thiru. MISA A.V. Aravarasan – Saraswathi"
              data-ta="திரு. மிசா. அ.வே. அரவரசன் – சரஸ்வதி அவர்கள் இல்லத்"
-             class="text-[11px] sm:text-xs font-bold uppercase tracking-[0.12em] text-kumkumBright leading-snug">
+             class="text-[11px] sm:text-xs font-bold uppercase tracking-[0.14em] text-kumkumBright leading-snug">
             House of Thiru. MISA A.V. Aravarasan – Saraswathi
           </p>
           <h2 data-en="Wedding Reception Invitation"
               data-ta="திருமண வரவேற்பு அழைப்பிதழ்"
-              class="font-cinzel text-xl sm:text-2xl font-bold text-kumkum leading-tight">
+              class="font-cinzel text-xl sm:text-2xl font-bold text-kumkum leading-tight tracking-wide">
             Wedding Reception Invitation
           </h2>
           <p class="font-tamil text-xs text-zariDark font-semibold">
             திரு. மிசா. அ.வே. அரவரசன் – சரஸ்வதி அவர்கள் இல்லத் திருமண வரவேற்பு அழைப்பிதழ்
           </p>
+          <div class="flex items-center justify-center gap-2.5 pt-1" aria-hidden="true">
+            <span class="h-[1px] w-14 bg-gradient-to-r from-transparent to-zari"></span>
+            <span class="text-zari text-[11px] leading-none">✦</span>
+            <span class="h-[1px] w-14 bg-gradient-to-l from-transparent to-zari"></span>
+          </div>
         </div>
 
         <!-- Golden Tirupati Temple Vimana, Thirunamam, Shankha & Chakra Emblem -->
-        <div class="mx-auto max-w-[300px]">
-          <svg viewBox="0 0 320 205" class="w-full h-auto block" role="img" aria-label="Golden Tirupati Perumal Temple Vimana with Thirunamam, Shankha, Chakra and Flanking Lamps">
+        <div class="relative mx-auto max-w-[320px] pt-1">
+          <!-- Scroll-Rotating Pulli Kolam Mandala (Framed Symmetrically Behind Vimana) -->
+          <svg id="hero-kolam-svg" viewBox="0 0 380 380" class="absolute inset-0 m-auto w-[250px] h-[250px] opacity-[0.17] pointer-events-none transition-transform duration-150 ease-out" fill="none" aria-hidden="true">
+            <path id="kolam-path-1"
+                  d="M190 22 C240 22, 358 140, 358 190 C358 240, 240 358, 190 358 C140 358, 22 240, 22 190 C22 140, 140 22, 190 22 Z"
+                  stroke="#D4AF37" stroke-width="2" />
+            <path id="kolam-path-2"
+                  d="M72 72 C145 48, 235 48, 308 72 C332 145, 332 235, 308 308 C235 332, 145 332, 72 308 C48 235, 48 145, 72 72 Z"
+                  stroke="#7A1427" stroke-width="1.6" />
+            <circle cx="190" cy="70" r="3" fill="#D4AF37" /><circle cx="190" cy="310" r="3" fill="#D4AF37" />
+            <circle cx="70" cy="190" r="3" fill="#D4AF37" /><circle cx="310" cy="190" r="3" fill="#D4AF37" />
+            <circle cx="120" cy="120" r="2.5" fill="#9C731D" /><circle cx="260" cy="120" r="2.5" fill="#9C731D" />
+            <circle cx="120" cy="260" r="2.5" fill="#9C731D" /><circle cx="260" cy="260" r="2.5" fill="#9C731D" />
+          </svg>
+
+          <svg viewBox="0 0 340 222" class="relative z-10 w-full h-auto block drop-shadow-[0_6px_14px_rgba(74,7,20,0.12)]" role="img" aria-label="Golden Tirupati Perumal Temple Vimana with Thirunamam, Shankha, Chakra and Flanking Lamps">
             <defs>
-              <radialGradient id="sanctumSun" cx="50%" cy="55%" r="50%">
-                <stop offset="0%" stop-color="#FFF2B8" stop-opacity="0.9" />
-                <stop offset="55%" stop-color="#D4AF37" stop-opacity="0.22" />
+              <radialGradient id="sanctumSun" cx="50%" cy="54%" r="50%">
+                <stop offset="0%" stop-color="#FFF7D1" stop-opacity="0.95" />
+                <stop offset="45%" stop-color="#F6DC8C" stop-opacity="0.32" />
+                <stop offset="78%" stop-color="#D4AF37" stop-opacity="0.1" />
                 <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
               </radialGradient>
+              <radialGradient id="lampFlameGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.9" />
+                <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.35" />
+                <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+              </radialGradient>
               <linearGradient id="vimanaGold" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#9C731D" />
-                <stop offset="35%" stop-color="#F6DC8C" />
-                <stop offset="68%" stop-color="#D4AF37" />
+                <stop offset="0%" stop-color="#8A6012" />
+                <stop offset="28%" stop-color="#F9E59E" />
+                <stop offset="58%" stop-color="#D4AF37" />
+                <stop offset="100%" stop-color="#7B520E" />
+              </linearGradient>
+              <linearGradient id="vimanaGoldVert" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#FFF0B8" />
+                <stop offset="50%" stop-color="#D4AF37" />
                 <stop offset="100%" stop-color="#8A6012" />
               </linearGradient>
+              <radialGradient id="sanctumInnerGlow" cx="50%" cy="45%" r="58%">
+                <stop offset="0%" stop-color="#5E0B1D" />
+                <stop offset="65%" stop-color="#2D040D" />
+                <stop offset="100%" stop-color="#190207" />
+              </radialGradient>
             </defs>
 
-            <!-- Soft Radiant Aura & Spinning Halo -->
-            <circle cx="160" cy="108" r="88" fill="url(#sanctumSun)" />
-            <g class="chakra-aura-spin" opacity="0.45">
-              <circle cx="160" cy="108" r="76" fill="none" stroke="#D4AF37" stroke-width="1" stroke-dasharray="3 5" />
-              <circle cx="160" cy="108" r="66" fill="none" stroke="#9C731D" stroke-width="0.7" />
+            <!-- Soft Radiant Aura & Spinning Sacred Halo -->
+            <circle cx="170" cy="116" r="96" fill="url(#sanctumSun)" />
+            <g class="chakra-aura-spin" opacity="0.48">
+              <circle cx="170" cy="116" r="82" fill="none" stroke="#D4AF37" stroke-width="1" stroke-dasharray="2.5 5.5" />
+              <circle cx="170" cy="116" r="71" fill="none" stroke="#9C731D" stroke-width="0.7" />
             </g>
 
-            <!-- Left Sacred Shankha (Conch) & Right Sudarshana Chakra -->
-            <g transform="translate(66, 76)" stroke="#9C731D" stroke-width="1.3" fill="#F6DC8C">
-              <path d="M0 -14 C10 -12, 14 0, 8 10 C3 17, -7 14, -8 5 C-9 -2, -3 -8, 4 -6" />
-              <circle cx="1" cy="2" r="2.5" fill="#4A0714" />
-            </g>
-            <g transform="translate(254, 76)">
-              <circle cx="0" cy="0" r="12" fill="none" stroke="#9C731D" stroke-width="1.8" />
-              <circle cx="0" cy="0" r="4" fill="#D4AF37" />
-              <path d="M0 -16 L0 16 M-16 0 L16 0 M-11 -11 L11 11 M-11 11 L11 -11" stroke="#D4AF37" stroke-width="1.4" />
-            </g>
-
-            <!-- Golden Ananda Nilayam Temple Vimana Silhouette -->
-            <path d="M160 20 L166 36 L154 36 Z" fill="url(#vimanaGold)" />
-            <circle cx="160" cy="16" r="3" fill="#D4AF37" />
-            <!-- Dome & Tiers -->
-            <path d="M126 68 C126 44, 142 36, 160 34 C178 36, 194 44, 194 68 Z" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="1.1" />
-            <rect x="114" y="68" width="92" height="14" rx="2.5" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="1" />
-            <rect x="102" y="82" width="116" height="16" rx="2.5" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="1" />
-            <!-- Sanctum Archway with Sacred Tirupati Thirunamam -->
-            <path d="M110 98 L210 98 L210 174 L110 174 Z" fill="#4A0714" stroke="url(#vimanaGold)" stroke-width="2" />
-            <path d="M126 174 L126 122 Q160 102 194 122 L194 174 Z" fill="#2A030B" stroke="#F6DC8C" stroke-width="1.3" />
-            <!-- Sacred Thirunamam Emblem inside Sanctum -->
-            <path d="M144 128 C144 150, 151 158, 160 158 C169 158, 176 150, 176 128" fill="none" stroke="#FFFDF6" stroke-width="5.2" stroke-linecap="round" />
-            <path d="M160 124 L160 154" stroke="#E11D48" stroke-width="4.2" stroke-linecap="round" />
-            <circle cx="160" cy="164" r="3.5" fill="#F6DC8C" />
-
-            <!-- Flanking Miniature Brass Kuthuvilakku Lamps -->
-            <g transform="translate(82, 134)">
-              <path d="M0 -8 C-3 -14, -2 -20, 0 -24 C2 -20, 3 -14, 0 -8 Z" fill="#FBBF24" />
-              <ellipse cx="0" cy="-6" rx="9" ry="3.2" fill="url(#vimanaGold)" />
-              <rect x="-2.2" y="-3" width="4.4" height="34" fill="url(#vimanaGold)" />
-              <path d="M-11 38 L11 38 L7 31 L-7 31 Z" fill="url(#vimanaGold)" />
-            </g>
-            <g transform="translate(238, 134)">
-              <path d="M0 -8 C-3 -14, -2 -20, 0 -24 C2 -20, 3 -14, 0 -8 Z" fill="#FBBF24" />
-              <ellipse cx="0" cy="-6" rx="9" ry="3.2" fill="url(#vimanaGold)" />
-              <rect x="-2.2" y="-3" width="4.4" height="34" fill="url(#vimanaGold)" />
-              <path d="M-11 38 L11 38 L7 31 L-7 31 Z" fill="url(#vimanaGold)" />
+            <!-- Left Sacred Shankha (Panchajanya Conch) -->
+            <g transform="translate(56, 78)">
+              <circle cx="0" cy="0" r="22" fill="url(#sanctumSun)" opacity="0.6" />
+              <!-- Conch Body & Spiral Apex -->
+              <path d="M-2 -18 C2 -18, 5 -14, 4 -10 C10 -9, 15 -2, 13 6 C11 13, 3 18, -5 16 C-12 14, -15 7, -12 0 C-10 -5, -7 -8, -4 -10 C-5 -14, -5 -18, -2 -18 Z"
+                    fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="1" />
+              <!-- Inner Lip Opening & Spiral Ridges -->
+              <path d="M-5 -6 C-10 -1, -10 8, -4 12 C0 14, 4 11, 4 6 C4 1, 1 -3, -3 -3" fill="#4A0714" stroke="#F9E59E" stroke-width="0.9" />
+              <path d="M3 -8 C7 -5, 9 1, 7 7 M5 -3 C8 0, 9 4, 6 9" fill="none" stroke="#FFF4CC" stroke-width="0.8" stroke-linecap="round" opacity="0.85" />
+              <path d="M-2 -18 L-2 -22" stroke="#D4AF37" stroke-width="1.3" stroke-linecap="round" />
             </g>
 
-            <!-- Golden Temple Base Plinth -->
-            <rect x="64" y="174" width="192" height="10" rx="4" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="1" />
+            <!-- Right Sacred Sudarshana Chakra (Flaming Discus) -->
+            <g transform="translate(284, 78)">
+              <circle cx="0" cy="0" r="22" fill="url(#sanctumSun)" opacity="0.6" />
+              <!-- 8 Sacred Outer Flames -->
+              <g fill="#F59E0B" stroke="#7B520E" stroke-width="0.6">
+                <path d="M0 -21 L2.5 -15 L-2.5 -15 Z" />
+                <path d="M0 21 L2.5 15 L-2.5 15 Z" />
+                <path d="M-21 0 L-15 -2.5 L-15 2.5 Z" />
+                <path d="M21 0 L15 -2.5 L15 2.5 Z" />
+                <path d="M-15 -15 L-9 -12 L-12 -9 Z" />
+                <path d="M15 -15 L9 -12 L12 -9 Z" />
+                <path d="M-15 15 L-9 12 L-12 9 Z" />
+                <path d="M15 15 L9 12 L12 9 Z" />
+              </g>
+              <circle cx="0" cy="0" r="14" fill="none" stroke="url(#vimanaGold)" stroke-width="2.6" />
+              <circle cx="0" cy="0" r="11" fill="none" stroke="#7B520E" stroke-width="0.7" />
+              <path d="M0 -11 L0 11 M-11 0 L11 0 M-7.8 -7.8 L7.8 7.8 M-7.8 7.8 L7.8 -7.8" stroke="#D4AF37" stroke-width="1.4" />
+              <circle cx="0" cy="0" r="4.2" fill="#4A0714" stroke="#F9E59E" stroke-width="1.2" />
+              <circle cx="0" cy="0" r="1.6" fill="#F9E59E" />
+            </g>
+
+            <!-- Golden Ananda Nilayam Temple Vimana -->
+            <!-- Kalasam Finial -->
+            <circle cx="170" cy="14" r="2.2" fill="#FFF2B8" />
+            <path d="M170 16 L175 28 L165 28 Z" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.8" />
+            <ellipse cx="170" cy="30" rx="8" ry="2.6" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.8" />
+            <!-- Sculpted Stupi Dome with Vertical Ribs -->
+            <path d="M132 66 C132 42, 149 32, 170 31 C191 32, 208 42, 208 66 Z" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="1.1" />
+            <path d="M170 31 L170 66 M152 36 C148 45, 146 55, 146 66 M188 36 C192 45, 194 55, 194 66" fill="none" stroke="#7B520E" stroke-width="0.8" opacity="0.55" />
+            <!-- Dome Lotus Collar & Tier 1 -->
+            <rect x="122" y="65" width="96" height="6" rx="2" fill="url(#vimanaGoldVert)" stroke="#7B520E" stroke-width="0.9" />
+            <rect x="115" y="71" width="110" height="13" rx="2" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="1" />
+            <!-- Kudu Arches on Tier 1 -->
+            <path d="M132 84 A5 5 0 0 1 142 84 M165 84 A5 5 0 0 1 175 84 M198 84 A5 5 0 0 1 208 84" fill="#4A0714" stroke="#F9E59E" stroke-width="0.8" />
+            <!-- Tier 2 Cornice (Kapota) -->
+            <path d="M102 84 L238 84 L232 98 L108 98 Z" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="1" />
+            <path d="M122 98 A6 6 0 0 1 134 98 M164 98 A6 6 0 0 1 176 98 M206 98 A6 6 0 0 1 218 98" fill="#4A0714" stroke="#F9E59E" stroke-width="0.8" />
+
+            <!-- Sanctum Garbhagriha Body & Flanking Temple Pillars -->
+            <rect x="112" y="98" width="116" height="86" fill="#4A0714" stroke="url(#vimanaGold)" stroke-width="2" />
+            <!-- Left & Right Carved Brass Pillars -->
+            <rect x="116" y="100" width="8" height="82" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.7" />
+            <rect x="216" y="100" width="8" height="82" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.7" />
+            <!-- Inner Gopura Sanctum Arch -->
+            <path d="M132 184 L132 128 Q170 105 208 128 L208 184 Z" fill="url(#sanctumInnerGlow)" stroke="#F6DC8C" stroke-width="1.5" />
+            <path d="M137 184 L137 131 Q170 111 203 131 L203 184" fill="none" stroke="#D4AF37" stroke-width="0.7" opacity="0.65" />
+
+            <!-- Sacred Tirupati Thirunamam Emblem inside Sanctum -->
+            <path d="M153 132 C153 155, 160 164, 170 164 C180 164, 187 155, 187 132" fill="none" stroke="#FFFDF6" stroke-width="5.2" stroke-linecap="round" />
+            <path d="M170 128 L170 160" stroke="#E11D48" stroke-width="4.2" stroke-linecap="round" />
+            <!-- Lotus Pedestal under Thirunamam -->
+            <path d="M154 174 Q170 167 186 174 L190 180 L150 180 Z" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.8" />
+            <circle cx="170" cy="170" r="3" fill="#FFF2B8" />
+
+            <!-- Flanking Traditional Brass Kuthuvilakku Lamps -->
+            <g transform="translate(84, 144)">
+              <circle cx="0" cy="-19" r="14" fill="url(#lampFlameGlow)" />
+              <path d="M0 -9 C-3.2 -15, -2.2 -21, 0 -25 C2.2 -21, 3.2 -15, 0 -9 Z" fill="#FBBF24" />
+              <circle cx="0" cy="-15" r="1.6" fill="#FFFBEB" />
+              <!-- 5-wick bowl + stepped stem + wide bell base -->
+              <path d="M-11 -7 L11 -7 L7 -2 L-7 -2 Z" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.7" />
+              <circle cx="0" cy="6" r="3.4" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.6" />
+              <rect x="-2.2" y="-2" width="4.4" height="34" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.6" />
+              <circle cx="0" cy="20" r="3.6" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.6" />
+              <path d="M-12 40 C-10 34, -6 32, 0 32 C6 32, 10 34, 12 40 Z" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.8" />
+            </g>
+            <g transform="translate(256, 144)">
+              <circle cx="0" cy="-19" r="14" fill="url(#lampFlameGlow)" />
+              <path d="M0 -9 C-3.2 -15, -2.2 -21, 0 -25 C2.2 -21, 3.2 -15, 0 -9 Z" fill="#FBBF24" />
+              <circle cx="0" cy="-15" r="1.6" fill="#FFFBEB" />
+              <path d="M-11 -7 L11 -7 L7 -2 L-7 -2 Z" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.7" />
+              <circle cx="0" cy="6" r="3.4" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.6" />
+              <rect x="-2.2" y="-2" width="4.4" height="34" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.6" />
+              <circle cx="0" cy="20" r="3.6" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.6" />
+              <path d="M-12 40 C-10 34, -6 32, 0 32 C6 32, 10 34, 12 40 Z" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.8" />
+            </g>
+
+            <!-- Stepped Golden Temple Plinth (Adhishthana) -->
+            <rect x="74" y="184" width="192" height="5" rx="2" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="0.8" />
+            <rect x="60" y="189" width="220" height="8" rx="3.5" fill="url(#vimanaGold)" stroke="#7B520E" stroke-width="1" />
           </svg>
         </div>
 
@@ -2569,14 +2640,13 @@
       });
 
       /* ---------------------------------------------------------------------
-         7. SCROLL-DRAWING PULLI KOLAM
+         7. SCROLL-ROTATING PULLI KOLAM MANDALA
          --------------------------------------------------------------------- */
-      const kolam1 = document.getElementById('kolam-path-1');
-      const kolam2 = document.getElementById('kolam-path-2');
+      const heroKolam = document.getElementById('hero-kolam-svg');
       function updateKolamOnScroll() {
-        const progress = Math.min(1, Math.max(0, (window.scrollY + 140) / 520));
-        if (kolam1) kolam1.style.strokeDashoffset = String(Math.round(1100 * (1 - progress)));
-        if (kolam2) kolam2.style.strokeDashoffset = String(Math.round(1020 * (1 - progress)));
+        if (heroKolam) {
+          heroKolam.style.transform = `rotate(${(window.scrollY * 0.08).toFixed(1)}deg)`;
+        }
       }
       window.addEventListener('scroll', updateKolamOnScroll, { passive: true });
       updateKolamOnScroll();
